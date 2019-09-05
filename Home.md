@@ -1,1 +1,7 @@
-Welcome to the TOBIAS wiki!
+* [Installation](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/installation)
+* [Tool overview](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/tool-overview)
+  * [ATACorrect](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/ATACorrect)
+  * [FootprintScores](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/Footprintscores)
+  * [BINDetect](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/BINDetect)
+  * [PlotAggregate](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/PlotAggregate)
+  * [PlotHeatmap](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/PlotHeatmap)
