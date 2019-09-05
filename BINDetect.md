@@ -1,4 +1,4 @@
-<img width=700 src="https://github.molgen.mpg.de/loosolab/TOBIAS/blob/master/figures/bindetect.png">
+<img width=700 src="https://github.com/loosolab/TOBIAS/blob/master/figures/bindetect.png">
 
 ---------------
 
