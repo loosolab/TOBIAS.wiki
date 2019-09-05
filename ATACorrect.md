@@ -1,5 +1,5 @@
 ### Background
-<img width=600 src="https://github.molgen.mpg.de/loosolab/TOBIAS/blob/master/figures/atacorrect.png">
+<img width=600 src="https://github.com/loosolab/TOBIAS/blob/master/figures/atacorrect.png">
 
 ---------------
 
