@@ -3,7 +3,7 @@ $ TOBIAS
  ______________________________________________________________________________
 |                                                                              |
 |                                ~ T O B I A S ~                               |
-|                    Transcription factor Occupancy prediction                 |
+|                   Transcription factor Occupancy prediction                  |
 |                       By Investigation of ATAC-seq Signal                    |
 |______________________________________________________________________________|
 
@@ -11,8 +11,8 @@ Usage: TOBIAS <TOOLNAME> [arguments]
 
 Tools for footprinting analysis:
    ATACorrect           Correct reads with regards to Tn5 sequence bias
-   FootprintScores      Calculate footprint scores from cutsites
-   BINDetect            Detects TF binding from footprints
+   ScoreBigwig          Calculate scores such as footprints from cutsites
+   BINDetect            Detect TF binding from footprints and motifs
 
 Tools for working with motifs/TFBS:
    TFBScan              Identify positions of TFBS given sequence and motifs
@@ -22,13 +22,18 @@ Tools for working with motifs/TFBS:
 Visualization tools:
    PlotAggregate        Aggregate of .bigwig-signal across TF binding sites
    PlotHeatmap          Heatmap of .bigwig-signal across TF binding sites
-   PlotBINDetect        Plotting function from BINDetect (to re-plot output)
    PlotChanges          Plot changes in TF binding across multiple conditions (from BINDetect output)
+   PlotTracks           Plot genomic tracks using the svist4get package
 
 Miscellaneous tools:
    MergePDF             Merge pdf files to one
+   MaxPos               Get .bed-positions of highest bigwig signal within .bed-regions
    SubsampleBam         Subsample a .bam-file using samtools
+   CreateNetwork        Create TF-gene network from annotated TFBS
+   Log2Table            Convert logs from PlotAggregate to tab-delimitered tables of footprint stats
 
 For help on each tool, please run: TOBIAS <TOOLNAME> --help
+For version number: TOBIAS --version
+
 
 ```
