@@ -17,7 +17,7 @@ $ TOBIAS (...)
 
 Description of each tool is found by running
 ``` TOBIAS 'TOOLNAME' --help ```
-or in the [Tool overview](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/Tool-overview).
+or in the [Tool overview](https://github.com/loosolab/TOBIAS/wiki/Tool-overview).
 
 
 ### Install from GitHub
