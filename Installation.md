@@ -1,13 +1,14 @@
 ### Quick start
-We recommend to install the TOBIAS package within a [conda](https://conda.io/docs/user-guide/tasks/manage-environments.html) environment:
+
+The TOBIAS package is available on PyPI to install via:
 ```bash
-$ git clone https://github.molgen.mpg.de/loosolab/TOBIAS
-$ cd TOBIAS
-$ conda env create -f snakemake_pipeline/environments/tobias.yaml
-$ source activate TOBIAS_ENV
-$ python setup.py install
+$ pip install tobias
 ```
 
+or as a Conda package on the Bioconda channel:
+```bash
+$ conda install tobias -c bioconda
+```
 
 The TOBIAS tools will then be available from the commandline:
 ``` 
@@ -19,29 +20,11 @@ Description of each tool is found by running
 or in the [Tool overview](https://github.molgen.mpg.de/loosolab/TOBIAS/wiki/Tool-overview).
 
 
-------------------------
-
-#### Local installation
-To install the TOBIAS tools within your current python installation, simply run:
-````bash
-$ git clone https://github.molgen.mpg.de/loosolab/TOBIAS
+### Install from GitHub
+To install directly from the repository, use the setup.py script:
+```bash
+$ git clone https://github.com/loosolab/TOBIAS.git
 $ cd TOBIAS
 $ python setup.py install
-````
-
-The requirements for the TOBIAS python package is:
-- python=3
-- pysam
-- pybigwig
-- pybedtools
-- moods
-- cython
-- matplotlib
-- numpy
-- scipy
-- pypdf2
-- scikit-learn
-- pandas
-- xlsxwriter
-- seaborn
+```
 
