@@ -1,4 +1,4 @@
-```` 
+```
 $ TOBIAS
  ______________________________________________________________________________
 |                                                                              |
@@ -17,6 +17,7 @@ Tools for footprinting analysis:
 Tools for working with motifs/TFBS:
    TFBScan              Identify positions of TFBS given sequence and motifs
    FormatMotifs         Utility to deal with motif files
+   ClusterMotifs        Cluster motifs by similarity
    ScoreBed             Score .bed-file with signal from .bigwig-file(s)
 
 Visualization tools:
@@ -31,9 +32,9 @@ Miscellaneous tools:
    SubsampleBam         Subsample a .bam-file using samtools
    CreateNetwork        Create TF-gene network from annotated TFBS
    Log2Table            Convert logs from PlotAggregate to tab-delimitered tables of footprint stats
+   FilterFragments      Tool for filtering fragments from a .bam-file based on the overlap of reads with .bed-regions
 
 For help on each tool, please run: TOBIAS <TOOLNAME> --help
 For version number: TOBIAS --version
-
 
 ```
