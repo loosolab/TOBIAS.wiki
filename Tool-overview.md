@@ -1,3 +1,5 @@
+An overview of all TOBIAS subtools can be found by running TOBIAS without parameters (or using --help):
+
 ```
 $ TOBIAS
  ______________________________________________________________________________
