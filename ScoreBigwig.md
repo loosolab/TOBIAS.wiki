@@ -1,7 +1,9 @@
 ### Background
 
 The main task in footprinting is to identify regions of protein binding across the genome. Using single basepair cutsite tracks (as produced by [ATACorrect](https://github.com/loosolab/TOBIAS/wiki/ATACorrect)), `TOBIAS ScoreBigwig` is used to calculate a continuous footprinting score across regions. The calculation of the TOBIAS footprint score is as follows:
+
 <img width=600 src="https://github.com/loosolab/TOBIAS/blob/master/figures/footprinting.png">
+
 This score takes into account the depletion of signal (negative counts), while also including the general accessibility of the nearby region. This helps to improve binding prediction for transcription factors with low footprintability (i.e. showing weak footprints). It is therefore important to note is that if there is no depletion, the score will converge to the accessibility of the flanking regions. A clear shape of a footprint is therefore not a necessity for a high footprint score to occur.
 
 ---------------
