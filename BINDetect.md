@@ -5,7 +5,7 @@ To make predictions on specific transcription factor binding, we need to combine
 
 
 ---------------
-# Example command  
+### Example command  
 
 To run transcription factor binding site prefiction and differential binding between Bcell and Tcells, use:
 ```
