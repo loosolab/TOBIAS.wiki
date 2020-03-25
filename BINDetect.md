@@ -11,7 +11,7 @@ To run transcription factor binding site prefiction and differential binding bet
 ```
 $ TOBIAS BINDetect --motifs test_data/motifs.jaspar --signals test_data/Bcell_footprints.bw test_data/Tcell_footprints.bw --genome test_data/genome.fa.gz --peaks test_data/merged_peaks_annotated.bed --peak_header test_data/merged_peaks_annotated_header.txt --outdir BINDetect_output --cond_names Bcell Tcell --cores 8
 ```
-_~ 1 minute (two conditions, 7500 peaks, 86 motifs)_
+~_1 minute (two conditions, 6000 peaks, 83 motifs)_
 
 BINDetect can also be used to predict binding for a single condition (which will turn off any estimation of differential binding):
 ``` 
