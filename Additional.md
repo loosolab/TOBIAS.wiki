@@ -43,6 +43,5 @@ $ TOBIAS PlotChanges --bindetect test_data/Tcell_bindetect_results.txt --TFS TF_
 **Identify positions of TFBS given sequence and motifs**
 ```
 $ TOBIAS TFBScan --motifs test_data/motifs.jaspar --fasta test_data/genome.fa.gz --cores 10
-
 $ TOBIAS TFBScan --motifs test_data/motifs.jaspar --fasta test_data/genome.fa.gz --cores 10 --regions test_data/merged_peaks_annotated.bed --add-region-columns
 ```
