@@ -1,4 +1,4 @@
-# Obtaining test data
+## Obtaining test data
 
 Data for the TOBIAS test commands found in this wiki can be obtained using `TOBIAS DownloadData`:
 ```
