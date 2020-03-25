@@ -29,6 +29,7 @@ Visualization tools:
    PlotTracks           Plot genomic tracks using the svist4get package
 
 Miscellaneous tools:
+   DownloadData         Download test data for the TOBIAS tools
    MergePDF             Merge pdf files to one
    MaxPos               Get .bed-positions of highest bigwig signal within .bed-regions
    SubsampleBam         Subsample a .bam-file using samtools
@@ -38,5 +39,6 @@ Miscellaneous tools:
 
 For help on each tool, please run: TOBIAS <TOOLNAME> --help
 For version number: TOBIAS --version
+
 
 ```

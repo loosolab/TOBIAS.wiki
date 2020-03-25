@@ -1,20 +1,44 @@
+### Background
+
+To make predictions on specific transcription factor binding, we need to combine footprint scores with the information of transcription factor binding motifs. This will enable us to estimate the binding positions of individual transcription factors across the genome. Simultanously, if we have multiple conditions, we are interested in the _differential binding_ of transcription factors, both globally and at single sites. `TOBIAS BINDetect` is a tool to integrate these different sources of information to predict transcription factor binding across multiple conditions:  
 <img width=700 src="https://github.com/loosolab/TOBIAS/blob/master/figures/bindetect.png">
 
+
+---------------
+# Example command  
+
+To run transcription factor binding site prefiction and differential binding between Bcell and Tcells, use:
+```
+$ TOBIAS BINDetect --motifs test_data/motifs.jaspar --signals test_data/Bcell_footprints.bw test_data/Tcell_footprints.bw --genome test_data/genome.fa.gz --peaks test_data/merged_peaks_annotated.bed --peak_header test_data/merged_peaks_annotated_header.txt --outdir BINDetect_output --cond_names Bcell Tcell --cores 8
+```
+_~ 1 minute (two conditions, 7500 peaks, 86 motifs)_
+
+BINDetect can also be used to predict binding for a single condition (which will turn off any estimation of differential binding):
+``` 
+$ TOBIAS BINDetect --motifs test_data/motifs.jaspar --signals test_data/Bcell_footprints.bw --genome test_data/genome.fa.gz --peaks test_data/merged_peaks_annotated.bed --peak_header test_data/merged_peaks_annotated_header.txt --outdir BINDetect_single_output --cond_names Bcell --cores 8
+```
+
+Or for a timeline of ATAC-seq experiments:
+```
+$ TOBIAS BINDetect --motifs test_data/motifs.jaspar --signals test_data/Tcell_day{1,2,3}_footprints.bw --genome test_data/genome.fa.gz --peaks test_data/merged_peaks_annotated.bed --peak_header test_data/merged_peaks_annotated_header.txt --outdir BINDetect_Tcell_output --time-series --cores 8
+```
 ---------------
 
-### Input     
+### Input parameters    
 
 * --signals  
-List of signal bigwigs with scores representing protein binding for each biological condition (higher scores = more evidence of binding). This can for example be coverage tracks or footprint scores calculated with `TOBIAS FootprintScores`. 
+List of signal bigwigs with scores representing protein binding for each biological condition (higher scores = more evidence of binding). This can for example be coverage tracks or footprint scores calculated with [`TOBIAS ScoreBigwig`](https://github.com/loosolab/TOBIAS/wiki/ScoreBigwig). 
 
 * --motifs   
 File containing motifs in either PFM, JASPAR or MEME format. These are the motifs which will be used to scan for binding sites.
 
 * --genome   
-The fasta file containing the full genome sequence for the given organism. Must fit to the names/lengths of the chromosomes in --signals bigwigs. 
+The fasta file containing the full genome sequence for the given organism. Must fit to the names/lengths of the chromosomes in `--signals` bigwigs. 
 
 * --peaks   
-The peaks representing open chromatin regions **across all conditions**. 
+The peaks representing open chromatin regions **across all conditions**. It is therefore also important that `--signals` were calculated across the same `--peaks`.
+
+Full input parameters can be found by running `TOBIAS BINDetect --help`.
 
 ---------------
 
@@ -24,7 +48,7 @@ In the output folder given in `--outdir`, the following files and folder structu
 - **\<outdir\>/\<TF\>/**  
 For each motif in `--motifs`, there will be a directory containing results from the scanning for this motif. The value of `<TF>` is given by the `--naming` parameter.
    - **\<outdir\>/\<TF\>/\<TF\>_overview.{txt,xlsx}**   
-      This is an overview of all motif occurrences in open regions (TFBS) for \<TF\>. The file exists in .txt (tab delimitered) and .xlsx format for easy filtering/sorting/etc.
+      This is an overview of all motif occurrences (TFBS) in `--peaks` for \<TF\>. The file exists in .txt (tab delimitered) and .xlsx format for easy filtering/sorting/etc.
    - **\<outdir\>/\<TF\>/beds/**    
    The beds-directory contains bedfiles for all sites as well as bound/unbound splits per condition. The _all-file contains all scores from `--signals` whereas the bound/unbound files contains only the score for the given condition in the last column. Values of \<condition\> are given by the `--cond_names` parameter.    
          - \<outdir\>/\<TF\>/beds/\<TF\>\_all.bed  
@@ -40,8 +64,10 @@ For each motif in `--motifs`, there will be a directory containing results from 
    - \<condition1\>_\<condition2\>_pvalue: The pvalue of the statistical test against a background model. This can be very small due to the large number of transcription factor binding sites found, so this should always be considered in combination with the \<condition1\>\_\<condition2\>\_change column.
 
 - **\<outdir\>/bindetect_figures.pdf**    
-   A multi-page PDF containing an overview of score-distributions for each condition as well as log2fc and bindetect volcano-plots for each condition-comparison. 
+   A multi-page PDF containing an overview of score-distributions for each condition as well as bindetect volcano-plots for each condition-comparison. 
 
 - **\<outdir\>/TF_distance_matrix.txt**    
    Distance matrix used to cluster the transcription factors in the bindetect_figures-dendrograms. This is based on the overlap of individual transcription factor binding sites.
 
+- **\<outdir>/bindetect_\*.html* (*new in 0.11.0)
+   Interactive differential plots (same data as shown in the 'bindetect_figures.pdf'-plots) with motif-logos included as hover over. 

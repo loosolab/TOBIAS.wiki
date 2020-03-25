@@ -1,7 +1,3 @@
-* [Installation](https://github.com/loosolab/TOBIAS/wiki/installation)
-* [Tool overview](https://github.com/loosolab/TOBIAS/wiki/tool-overview)
-  * [ATACorrect](https://github.com/loosolab/TOBIAS/wiki/ATACorrect)
-  * [FootprintScores](https://github.com/loosolab/TOBIAS/wiki/Footprintscores)
-  * [BINDetect](https://github.com/loosolab/TOBIAS/wiki/BINDetect)
-  * [PlotAggregate](https://github.com/loosolab/TOBIAS/wiki/PlotAggregate)
-  * [PlotHeatmap](https://github.com/loosolab/TOBIAS/wiki/PlotHeatmap)
+Welcome to the wiki for TOBIAS! Here you can find information about installation and usage of the individual TOBIAS tools.
+
+An overview of the pages are found in the box to the right --> 
