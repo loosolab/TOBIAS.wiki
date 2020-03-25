@@ -11,7 +11,7 @@ This score takes into account the depletion of signal (negative counts), while a
 ```
 $ TOBIAS FootprintScores --signal test_data/Bcell_corrected.bw --regions test_data/merged_peaks.bed --output Bcell_footprints.bw --cores 8
 ```
-_~ 1 minute_
+~_1 minute_
 
 ---------------
 
