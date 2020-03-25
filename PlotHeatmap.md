@@ -3,7 +3,7 @@
 Similar to PlotAggregate, PlotHeatmap will plot the aggregate signal of TFBS across different signals, but will also output the individual signals per site as a heatmap.
 
 ---------------------
-### Example command
+### Example commands
 
 *Comparison of signal across different bigwigs*
 ```
