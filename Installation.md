@@ -30,7 +30,7 @@ Next, you can install TOBIAS into the environment as explained above.
 
 ### Install from GitHub
 
-To install directly from the repository, use the setup.py script:
+To install directly from the repository, the python package Cython is needed to build the C-extensions used by TOBIAS. You can obtain Cython with `pip install cython`. TOBIAS can then be installed using the setup.py script:
 ```bash
 $ git clone https://github.com/loosolab/TOBIAS.git
 $ cd TOBIAS
