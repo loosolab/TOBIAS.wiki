@@ -23,6 +23,8 @@ or in the [Tool overview](https://github.com/loosolab/TOBIAS/wiki/Tool-overview)
 
 For some tools, external programs such as 'samtools' and 'bedtools' are needed. For 'TOBIAS MotifClust', the python package 'gimmemotifs' is needed. We therefore recommend using the included conda environment to install dependencies of TOBIAS:
 ```
+$ git clone https://github.com/loosolab/TOBIAS.git
+$ cd TOBIAS
 $ conda env create -f tobias_env.yaml
 $ source activate TOBIAS_ENV
 ```
