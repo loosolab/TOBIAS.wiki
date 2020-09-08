@@ -1,5 +1,5 @@
 ### Background
-Analysis using `TOBIAS BINDetect` provides a prediction of bound transcription factors . Due to the possibility of annotating , we can use the combined pool of binding sites to unravel transcription factor binding networks. The concept of TF-TF binding networks is illustrated here:
+Analysis using `TOBIAS BINDetect` provides a prediction of bound transcription factors. Due to the possibility of annotating TFBS, we can use the combined pool of binding sites to unravel transcription factor binding networks. The concept of TF-TF binding networks is illustrated here:
 <img width=600 src="https://github.com/loosolab/TOBIAS/blob/master/figures/network.png">
 
 `TOBIAS CreateNetwork` is a tool taking annotated transcription factors and gene-TF pairs to identify TF-binding cascades.
