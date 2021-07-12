@@ -48,7 +48,19 @@ In the output folder given in `--outdir`, the following files and folder structu
 - **\<outdir\>/\<TF\>/**  
 For each motif in `--motifs`, there will be a directory containing results from the scanning for this motif. The value of `<TF>` is given by the `--naming` parameter.
    - **\<outdir\>/\<TF\>/\<TF\>_overview.{txt,xlsx}**   
-      This is an overview of all motif occurrences (TFBS) in `--peaks` for \<TF\>. The file exists in .txt (tab delimitered) and .xlsx format for easy filtering/sorting/etc.
+      This is an overview of all motif occurrences (TFBS) in `--peaks` for \<TF\>. The file exists in .txt (tab delimitered) and .xlsx format for easy filtering/sorting/etc. The columns of these files are:
+
+      | Column name(s) | Explanation |
+      | ----------- | ----------- |
+      | TFBS_chr/TFBS_start/TFBS_end/TFBS_name | The genomic location and name of the TF. |
+      | TFBS_score | The score of the TF motif against the genomic sequence i.e. how well does the motif fit to the sequence. |
+      | TFBS_strand | Whether the motif hit is on the +/- strand. |
+      | peak_chr/peak_start/peak_end | The genomic location of the peak in which the TFBS lies. |
+      | additional_\<i\> | Any additional columns given within `--peaks`. The names of these can be controlled by the `--peak-header` argument. |
+      | \<condition\>_score | The footprint score within \<condition\> for this specific TFBS. |
+      | \<condition\>_bound | A boolean indicator whether this binding sites was predicted bound (1) or unbound (0) within \<condition\>. |
+      | \<condition1\>_\<condition2\>_log2fc | The log2 fold change between the footprint scores of the two conditions. Tells you whether the TFBS was predicted to be more/less bound between the conditions. |
+
    - **\<outdir\>/\<TF\>/beds/**    
    The beds-directory contains bedfiles for all sites as well as bound/unbound splits per condition. The _all-file contains all scores from `--signals` whereas the bound/unbound files contains only the score for the given condition in the last column. Values of \<condition\> are given by the `--cond_names` parameter.    
          - \<outdir\>/\<TF\>/beds/\<TF\>\_all.bed  
@@ -57,11 +69,13 @@ For each motif in `--motifs`, there will be a directory containing results from 
 
 - **\<outdir\>/bindetect\_results.{txt,xlsx}**    
    This file contains results from the total bindetect run. Each line is a TF and columns are:
-   - TF_name: Name as estimated by `--naming`
-   - total\_tfbs: number of binding sites found in input --peaks
-   - \<condition\>\_bound: Number of sites predicted bound in the given condition. This is estimated independently per condition based on the distribution of scores, and is therefore very dependent on how well the threshold for bound/unbound was set. It can therefore happen that a transcription factor has more bound sites in condition1 than in condition2, but has a negative \<condition1>_\<condition2>_change score, which would support more bound sites in condition2. In this case, the \_change score is the more correct metric to use. 
-   - \<condition1\>\_\<condition2\>\_change: The differential binding score for the TF between the two conditions. Negative values imply more bound in condition2
-   - \<condition1\>_\<condition2\>_pvalue: The pvalue of the statistical test against a background model. This can be very small due to the large number of transcription factor binding sites found, so this should always be considered in combination with the \<condition1\>\_\<condition2\>\_change column.
+    | Column name(s) | Explanation |
+    | ----------- | ----------- |
+    | TF_name | Name as estimated by `--naming`. |
+   | total\_tfbs | Number of binding sites found in input --peaks. |
+   | \<condition\>\_bound | Number of sites predicted bound in the given condition. This is estimated independently per condition based on the distribution of scores, and is therefore very dependent on how well the threshold for bound/unbound was set. It can therefore happen that a transcription factor has more bound sites in condition1 than in condition2, but has a negative \<condition1>_\<condition2>_change score, which would support more bound sites in condition2. In this case, the \_change score is the more correct metric to use. |
+   | \<condition1\>\_\<condition2\>\_change | The differential binding score for the TF between the two conditions. Negative values imply more bound in condition2 |
+   | \<condition1\>_\<condition2\>_pvalue | The pvalue of the statistical test against a background model. This can be very small due to the large number of transcription factor binding sites found, so this should always be considered in combination with the \<condition1\>\_\<condition2\>\_change column. |
 
 - **\<outdir\>/bindetect_figures.pdf**    
    A multi-page PDF containing an overview of score-distributions for each condition as well as bindetect volcano-plots for each condition-comparison. 
