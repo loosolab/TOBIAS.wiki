@@ -1,6 +1,7 @@
 * [Home](https://github.com/loosolab/TOBIAS/wiki/home)
 * [Installation](https://github.com/loosolab/TOBIAS/wiki/installation)
 * [Download test data](https://github.com/loosolab/TOBIAS/wiki/test-data)
+* [FAQ](https://github.com/loosolab/TOBIAS/wiki/FAQ)
 * [Tool overview](https://github.com/loosolab/TOBIAS/wiki/tool-overview)
   * [ATACorrect](https://github.com/loosolab/TOBIAS/wiki/ATACorrect)
   * [ScoreBigwig](https://github.com/loosolab/TOBIAS/wiki/ScoreBigwig)
