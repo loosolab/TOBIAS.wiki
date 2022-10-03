@@ -80,6 +80,9 @@ For each motif in `--motifs`, there will be a directory containing results from 
    | \<condition\>\_bound | Number of sites predicted bound in the given condition. This is estimated based on the distribution of scores, and is therefore very dependent on how well the threshold for bound/unbound was set. It can therefore happen that a transcription factor has more bound sites in condition1 than in condition2, but has a negative \<condition1>_\<condition2>_change score, which would support more bound sites in condition2. In this case, the \_change score is the more correct metric to use. |
    | \<condition1\>\_\<condition2\>\_change | The differential binding score for the TF between the two conditions. Negative values imply more bound in condition2. |
    | \<condition1\>_\<condition2\>_pvalue | The pvalue of the statistical test against a background model. This can be very small due to the large number of transcription factor binding sites found, so this should always be considered in combination with the \<condition1\>\_\<condition2\>\_change column. |
+  | \<condition1\>_\<condition2\>_highlighted* | A True/False value indicating whether the TF was highlighted in the respective BINDetect volcano plot. The top TFs are highlighted following the criteria: -log10(p-value) above the 95% quantile and/or differential binding scores smaller/larger than the 5% and 95% quantiles (top 5% in each direction). |
+
+\* new in TOBIAS 0.14.0
 
 - **\<outdir\>/bindetect_figures.pdf**    
    A multi-page PDF containing an overview of score-distributions for each condition as well as bindetect volcano-plots for each condition-comparison. 
