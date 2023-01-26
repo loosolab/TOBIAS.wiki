@@ -4,7 +4,7 @@ Similar to other enzymes used in chromatin accessibility assays (e.g. DNaseI for
 
 The TOBIAS ATACorrect tool corrects this bias to yield a corrected signal, which simultanously serves to identify regions "less cut than expected", indicating regions of Tn5 protection due to protein binding. An overview of the estimation is seen here:
 
-<img width=600 src="https://github.com/loosolab/TOBIAS/blob/master/figures/atacorrect.png">
+<img width=600 src="https://github.com/loosolab/TOBIAS/blob/main/figures/atacorrect.png">
 
 ---------------
 ### Example command
