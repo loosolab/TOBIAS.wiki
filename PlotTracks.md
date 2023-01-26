@@ -8,5 +8,5 @@ $ TOBIAS PlotTracks --bigwigs test_data/*cell_corrected.bw --bigwigs test_data/*
 ---- 
 ### Example output
 
-<img width=600 src="https://github.com/loosolab/TOBIAS/blob/master/figures/chr4-119628321-119629356.png">
-<img width=600 src="https://github.com/loosolab/TOBIAS/blob/master/figures/chr4-163701830-163702617.png">
+<img width=600 src="https://github.com/loosolab/TOBIAS/blob/main/figures/chr4-119628321-119629356.png">
+<img width=600 src="https://github.com/loosolab/TOBIAS/blob/main/figures/chr4-163701830-163702617.png">
