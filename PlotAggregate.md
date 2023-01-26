@@ -28,8 +28,8 @@ $ TOBIAS PlotAggregate --TFBS test_data/BATF_all.bed  --signals test_data/Bcell_
 ```
 ~_3 seconds_
 
-<a href="https://github.com/loosolab/TOBIAS/blob/master/figures/BATF_footprint_comparison_all.png">
-<img width=600 src="https://github.com/loosolab/TOBIAS/blob/master/figures/BATF_footprint_comparison_all.png">
+<a href="https://github.com/loosolab/TOBIAS/blob/main/figures/BATF_footprint_comparison_all.png">
+<img width=600 src="https://github.com/loosolab/TOBIAS/blob/main/figures/BATF_footprint_comparison_all.png">
 </a>
 <br/><br/>  
 
@@ -39,8 +39,8 @@ $ TOBIAS PlotAggregate --TFBS test_data/BATF_Bcell_bound.bed test_data/BATF_Tcel
 ```
 ~_5 seconds_
 
-<a href="https://github.com/loosolab/TOBIAS/blob/master/figures/BATF_footprint_comparison_subsets.png">
-<img width=400 src="https://github.com/loosolab/TOBIAS/blob/master/figures/BATF_footprint_comparison_subsets.png">  
+<a href="https://github.com/loosolab/TOBIAS/blob/main/figures/BATF_footprint_comparison_subsets.png">
+<img width=400 src="https://github.com/loosolab/TOBIAS/blob/main/figures/BATF_footprint_comparison_subsets.png">  
 </a>  
 <br/><br/>  
 
@@ -50,8 +50,8 @@ $ TOBIAS PlotAggregate --TFBS test_data/IRF1_all.bed test_data/IRF1_Bcell_bound.
 ```
 ~_8 seconds_
 
-<a href="https://github.com/loosolab/TOBIAS/blob/master/figures/IRF1_footprint.png">
-<img width=400 src="https://github.com/loosolab/TOBIAS/blob/master/figures/IRF1_footprint.png">  
+<a href="https://github.com/loosolab/TOBIAS/blob/main/figures/IRF1_footprint.png">
+<img width=400 src="https://github.com/loosolab/TOBIAS/blob/main/figures/IRF1_footprint.png">  
 </a>  
 
 
