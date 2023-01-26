@@ -1,7 +1,7 @@
 ### Background
 
 To make predictions on specific transcription factor binding, we need to combine footprint scores with the information of transcription factor binding motifs. This will enable us to estimate the binding positions of individual transcription factors across the genome. Simultanously, if we have multiple conditions, we are interested in the _differential binding_ of transcription factors, both globally and at single sites. `TOBIAS BINDetect` is a tool to integrate these different sources of information to predict transcription factor binding across multiple conditions:  
-<img width=700 src="https://github.com/loosolab/TOBIAS/blob/master/figures/bindetect.png">
+<img width=700 src="https://github.com/loosolab/TOBIAS/blob/main/figures/bindetect.png">
 
 
 ---------------
