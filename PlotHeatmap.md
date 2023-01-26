@@ -16,6 +16,6 @@ $ TOBIAS PlotHeatmap --TFBS test_data/BATF_Bcell_bound.bed test_data/BATF_Bcell_
 ```
 ~_6 seconds_
 
-<a href="https://github.com/loosolab/TOBIAS/blob/master/figures/BATF_heatmap.png">
-<img width=400 src="https://github.com/loosolab/TOBIAS/blob/master/figures/BATF_heatmap.png">
+<a href="https://github.com/loosolab/TOBIAS/blob/main/figures/BATF_heatmap.png">
+<img width=400 src="https://github.com/loosolab/TOBIAS/blob/main/figures/BATF_heatmap.png">
 </a>
